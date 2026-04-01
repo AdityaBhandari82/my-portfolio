@@ -53,6 +53,7 @@ body {
   font-size: 22px;
   font-weight: bold;
   background: linear-gradient(90deg, var(--primary), var(--secondary));
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -91,6 +92,7 @@ body {
 
 .hero span {
   background: linear-gradient(90deg, var(--primary), var(--secondary));
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -199,4 +201,56 @@ p {
 /* FIX NAVBAR OVERLAP */
 .page, .section {
   padding-top: 120px;
+}
+
+/* HERO CONTAINER */
+.hero-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* TEXT */
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+}
+
+.hero-text span {
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+    background-clip: text;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* IMAGE */
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 3px solid #38bdf8;
+
+  box-shadow: 0 0 40px rgba(56,189,248,0.4);
+  transition: 0.3s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
 }
